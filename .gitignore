@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Benchmark run artifacts (never commit case content, sealed ZIPs or session exports)
+ORBIT_V82/
+RESULTS/
+RUNS/
+SESSION_BINDING.json
+STATE.json
+activity_journal.jsonl
+session_raw/
+session_exports/
+*.session.jsonl
+*.zip
+
+# Local configuration and credentials
+config.yaml
+.env
+.env.local
+.DS_Store
+*.bak
+*.bak.*
